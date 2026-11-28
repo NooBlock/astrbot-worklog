@@ -43,7 +43,7 @@ C:\Users\<USER>\AppData\Local\Programs\uv                       ← uv.exe / uvx
 变更后的完整用户 PATH：
 
 ```
-C:\Users\<USER>\.local\bin;C:\Users\<USER>\AppData\Local\Programs\Python\Python312;C:\Users\<USER>\AppData\Local\Programs\Python\Python312\Scripts;C:\Users\<USER>\AppData\Local\Programs\nodejs;C:\Users\<USER>\AppData\Local\Programs\uv;D:\deepseek harness\resources\runtime\cli\bin;C:\Users\<USER>\AppData\Local\Microsoft\WindowsApps
+C:\Users\<USER>\.local\bin;C:\Users\<USER>\AppData\Local\Programs\Python\Python312;C:\Users\<USER>\AppData\Local\Programs\Python\Python312\Scripts;C:\Users\<USER>\AppData\Local\Programs\nodejs;C:\Users\<USER>\AppData\Local\Programs\uv;<DSH_DIR>\resources\runtime\cli\bin;C:\Users\<USER>\AppData\Local\Microsoft\WindowsApps
 ```
 
 > ⚠️ PATH 改动**只对新打开的终端生效**。已经开着的终端、VS Code、CMD/PowerShell 窗口需要重启才能识别新命令。

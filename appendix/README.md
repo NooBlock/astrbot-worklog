@@ -12,7 +12,7 @@
 
 - 所有 WebUI 密码、OneBot access token、JWT secret、API Key → `<REDACTED_*>`；
 - QQ 号 → `<QQ_UIN_*>`，QQ 昵称 → `<QQ_NICKNAME>`；
-- 用户目录 `C:\Users\A` → `C:\Users\<USER>`；
-- 工作区路径 `D:\deepseek bot project` → `<WORKSPACE>`，SnowLuma 目录 → `<SNOWLUMA_DIR>`。
+- 用户目录 → `C:\Users\<USER>`；
+- 工作区路径 → `<WORKSPACE>`；SnowLuma 目录 → `<SNOWLUMA_DIR>`。
 
 原文里的时间、命令、报错与结论均未改动。

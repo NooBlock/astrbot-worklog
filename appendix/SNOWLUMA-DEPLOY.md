@@ -158,7 +158,7 @@ curl.exe -X POST http://127.0.0.1:3000/get_login_info -H "Authorization: Bearer 
 | --- | --- |
 | 启动报 `spawn EPERM` | 在 DSH 沙箱里启动了；改用 `<SNOWLUMA_DIR>\Start-SnowLuma.bat` 在沙箱外启动 |
 | 日志 `process=Low` | 程序文件被打了 Low 完整性标签（多半是从 DSH 工作区复制的）；重新解压到 `<SNOWLUMA_DIR>` |
-| 注入失败 / 找不到 QQ | 确认 `D:\software\QQ\QQ.exe` 正在运行、与 SnowLuma 同一 Windows 用户、权限一致 |
+| 注入失败 / 找不到 QQ | 确认 `<QQ_DIR>\QQ.exe` 正在运行、与 SnowLuma 同一 Windows 用户、权限一致 |
 | SnowLuma 连不上 AstrBot | 确认 AstrBot 已启动且 6199 监听、token 一致；SnowLuma 每 5s 自动重连 |
 | WebUI 打不开 | 检查 5099 是否被占用；`runtime.json` 里 `webuiPort` 可改 |
 | 忘记 WebUI 密码 | 删除 `<SNOWLUMA_DIR>\config\webui.json` 后用启动脚本（`SNOWLUMA_WEBUI_BOOTSTRAP_PASSWORD=<REDACTED_PASSWORD>`）重启 |
